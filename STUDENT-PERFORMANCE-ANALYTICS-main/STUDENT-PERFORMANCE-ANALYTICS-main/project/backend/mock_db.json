@@ -1,0 +1,616 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Mr. Harrison",
+      "email": "teacher@school.edu",
+      "password": "$2a$10$Y5n2b.eE9aYV6d0H93Z6U.sF77uUf34WcW77zP8uN7e.7kK.2sN5m",
+      "role": "teacher"
+    },
+    {
+      "id": 2,
+      "name": "Mrs. Gable",
+      "email": "teacher2@school.edu",
+      "password": "$2a$10$Y5n2b.eE9aYV6d0H93Z6U.sF77uUf34WcW77zP8uN7e.7kK.2sN5m",
+      "role": "teacher"
+    },
+    {
+      "id": 3,
+      "name": "John Doe",
+      "email": "student@school.edu",
+      "password": "$2a$10$Y5n2b.eE9aYV6d0H93Z6U.sF77uUf34WcW77zP8uN7e.7kK.2sN5m",
+      "role": "student"
+    },
+    {
+      "id": 4,
+      "name": "Emily Watson",
+      "email": "emily@school.edu",
+      "password": "$2a$10$Y5n2b.eE9aYV6d0H93Z6U.sF77uUf34WcW77zP8uN7e.7kK.2sN5m",
+      "role": "student"
+    },
+    {
+      "id": 5,
+      "name": "Alex Rivera",
+      "email": "alex@school.edu",
+      "password": "$2a$10$Y5n2b.eE9aYV6d0H93Z6U.sF77uUf34WcW77zP8uN7e.7kK.2sN5m",
+      "role": "student"
+    },
+    {
+      "id": 6,
+      "name": "Sarah Connor",
+      "email": "sarah@school.edu",
+      "password": "$2a$10$Y5n2b.eE9aYV6d0H93Z6U.sF77uUf34WcW77zP8uN7e.7kK.2sN5m",
+      "role": "student"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "user_id": 3,
+      "class_name": "Grade 10-A",
+      "attendance_pct": 82.5,
+      "enrolled_subjects": "[1,2,3,4]",
+      "academic_year": "2025-2026",
+      "photo_url": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": 2,
+      "user_id": 4,
+      "class_name": "Grade 10-A",
+      "attendance_pct": 96.2,
+      "enrolled_subjects": "[1,2,3,4]",
+      "academic_year": "2025-2026",
+      "photo_url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": 3,
+      "user_id": 5,
+      "class_name": "Grade 10-B",
+      "attendance_pct": 68.4,
+      "enrolled_subjects": "[1,3]",
+      "academic_year": "2025-2026",
+      "photo_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": 4,
+      "user_id": 6,
+      "class_name": "Grade 10-B",
+      "attendance_pct": 91.5,
+      "enrolled_subjects": "[1,2,3,4]",
+      "academic_year": "2025-2026",
+      "photo_url": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&auto=format&fit=crop&q=60"
+    }
+  ],
+  "subjects": [
+    {
+      "id": 1,
+      "name": "Mathematics",
+      "teacher_id": 1
+    },
+    {
+      "id": 2,
+      "name": "History",
+      "teacher_id": 1
+    },
+    {
+      "id": 3,
+      "name": "Science",
+      "teacher_id": 2
+    },
+    {
+      "id": 4,
+      "name": "English",
+      "teacher_id": 2
+    }
+  ],
+  "scores": [
+    {
+      "id": 1,
+      "student_id": 1,
+      "subject_id": 1,
+      "score": 85,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 2,
+      "student_id": 1,
+      "subject_id": 1,
+      "score": 82,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 3,
+      "student_id": 1,
+      "subject_id": 1,
+      "score": 80,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 4,
+      "student_id": 1,
+      "subject_id": 1,
+      "score": 78,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 5,
+      "student_id": 1,
+      "subject_id": 1,
+      "score": 62,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 6,
+      "student_id": 1,
+      "subject_id": 2,
+      "score": 79,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 7,
+      "student_id": 1,
+      "subject_id": 2,
+      "score": 77.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 8,
+      "student_id": 1,
+      "subject_id": 2,
+      "score": 76.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 9,
+      "student_id": 1,
+      "subject_id": 2,
+      "score": 75.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 10,
+      "student_id": 1,
+      "subject_id": 2,
+      "score": 74.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 11,
+      "student_id": 1,
+      "subject_id": 3,
+      "score": 74,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 12,
+      "student_id": 1,
+      "subject_id": 3,
+      "score": 72.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 13,
+      "student_id": 1,
+      "subject_id": 3,
+      "score": 80.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 14,
+      "student_id": 1,
+      "subject_id": 3,
+      "score": 79.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 15,
+      "student_id": 1,
+      "subject_id": 3,
+      "score": 78.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 16,
+      "student_id": 1,
+      "subject_id": 4,
+      "score": 78,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 17,
+      "student_id": 1,
+      "subject_id": 4,
+      "score": 76.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 18,
+      "student_id": 1,
+      "subject_id": 4,
+      "score": 75.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 19,
+      "student_id": 1,
+      "subject_id": 4,
+      "score": 74.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 20,
+      "student_id": 1,
+      "subject_id": 4,
+      "score": 82.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 21,
+      "student_id": 2,
+      "subject_id": 1,
+      "score": 92,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 22,
+      "student_id": 2,
+      "subject_id": 1,
+      "score": 90.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 23,
+      "student_id": 2,
+      "subject_id": 1,
+      "score": 89.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 24,
+      "student_id": 2,
+      "subject_id": 1,
+      "score": 97.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 25,
+      "student_id": 2,
+      "subject_id": 1,
+      "score": 96.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 26,
+      "student_id": 2,
+      "subject_id": 2,
+      "score": 96,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 27,
+      "student_id": 2,
+      "subject_id": 2,
+      "score": 94.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 28,
+      "student_id": 2,
+      "subject_id": 2,
+      "score": 93.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 29,
+      "student_id": 2,
+      "subject_id": 2,
+      "score": 92.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 30,
+      "student_id": 2,
+      "subject_id": 2,
+      "score": 91.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 31,
+      "student_id": 2,
+      "subject_id": 3,
+      "score": 91,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 32,
+      "student_id": 2,
+      "subject_id": 3,
+      "score": 89.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 33,
+      "student_id": 2,
+      "subject_id": 3,
+      "score": 97.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 34,
+      "student_id": 2,
+      "subject_id": 3,
+      "score": 96.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 35,
+      "student_id": 2,
+      "subject_id": 3,
+      "score": 95.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 36,
+      "student_id": 2,
+      "subject_id": 4,
+      "score": 95,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 37,
+      "student_id": 2,
+      "subject_id": 4,
+      "score": 93.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 38,
+      "student_id": 2,
+      "subject_id": 4,
+      "score": 92.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 39,
+      "student_id": 2,
+      "subject_id": 4,
+      "score": 91.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 40,
+      "student_id": 2,
+      "subject_id": 4,
+      "score": 99.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 41,
+      "student_id": 3,
+      "subject_id": 1,
+      "score": 60,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 42,
+      "student_id": 3,
+      "subject_id": 1,
+      "score": 58.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 43,
+      "student_id": 3,
+      "subject_id": 1,
+      "score": 57.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 44,
+      "student_id": 3,
+      "subject_id": 1,
+      "score": 65.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 45,
+      "student_id": 3,
+      "subject_id": 1,
+      "score": 64.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 46,
+      "student_id": 3,
+      "subject_id": 3,
+      "score": 59,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 47,
+      "student_id": 3,
+      "subject_id": 3,
+      "score": 57.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 48,
+      "student_id": 3,
+      "subject_id": 3,
+      "score": 65.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 49,
+      "student_id": 3,
+      "subject_id": 3,
+      "score": 64.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 50,
+      "student_id": 3,
+      "subject_id": 3,
+      "score": 63.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 51,
+      "student_id": 4,
+      "subject_id": 1,
+      "score": 76,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 52,
+      "student_id": 4,
+      "subject_id": 1,
+      "score": 74.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 53,
+      "student_id": 4,
+      "subject_id": 1,
+      "score": 73.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 54,
+      "student_id": 4,
+      "subject_id": 1,
+      "score": 81.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 55,
+      "student_id": 4,
+      "subject_id": 1,
+      "score": 80.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 56,
+      "student_id": 4,
+      "subject_id": 2,
+      "score": 80,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 57,
+      "student_id": 4,
+      "subject_id": 2,
+      "score": 78.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 58,
+      "student_id": 4,
+      "subject_id": 2,
+      "score": 77.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 59,
+      "student_id": 4,
+      "subject_id": 2,
+      "score": 76.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 60,
+      "student_id": 4,
+      "subject_id": 2,
+      "score": 75.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 61,
+      "student_id": 4,
+      "subject_id": 3,
+      "score": 75,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 62,
+      "student_id": 4,
+      "subject_id": 3,
+      "score": 73.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 63,
+      "student_id": 4,
+      "subject_id": 3,
+      "score": 81.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 64,
+      "student_id": 4,
+      "subject_id": 3,
+      "score": 80.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 65,
+      "student_id": 4,
+      "subject_id": 3,
+      "score": 79.2,
+      "exam_date": "2026-06-15"
+    },
+    {
+      "id": 66,
+      "student_id": 4,
+      "subject_id": 4,
+      "score": 79,
+      "exam_date": "2026-02-15"
+    },
+    {
+      "id": 67,
+      "student_id": 4,
+      "subject_id": 4,
+      "score": 77.8,
+      "exam_date": "2026-03-15"
+    },
+    {
+      "id": 68,
+      "student_id": 4,
+      "subject_id": 4,
+      "score": 76.6,
+      "exam_date": "2026-04-15"
+    },
+    {
+      "id": 69,
+      "student_id": 4,
+      "subject_id": 4,
+      "score": 75.4,
+      "exam_date": "2026-05-15"
+    },
+    {
+      "id": 70,
+      "student_id": 4,
+      "subject_id": 4,
+      "score": 83.2,
+      "exam_date": "2026-06-15"
+    }
+  ],
+  "flags": [
+    {
+      "id": 1,
+      "student_id": 1,
+      "type": "academic",
+      "severity": "At Risk",
+      "note": "Academic drop detected in Mathematics. Exam score dropped from 78.00% to 62.00% (-20.51% drop).",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "student_id": 3,
+      "type": "attendance",
+      "severity": "Critical",
+      "note": "Attendance is 68.40%, which is below the safe threshold of 75.00%.",
+      "status": "active"
+    }
+  ]
+}
